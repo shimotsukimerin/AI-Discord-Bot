@@ -1,0 +1,58 @@
+[discord]
+token = "YOUR_DISCORD_BOT_TOKEN"
+prefix = "!"
+main_color = "#5865F2"
+error_color = "#ED4245"
+
+[gemini]
+api_key = "YOUR_GEMINI_API_KEY"
+default_model = "gemini-3.6-flash"
+image_model = "gemini-3.1-flash-image"
+moderation_model = "gemini-3.5-flash-lite"
+
+[gemini.generation]
+temperature = 0.7
+top_p = 0.95
+max_output_tokens = 2048
+
+[chatbot]
+enabled = false
+channel_id = 0
+ignored_users = []
+# Maximum number of user+assistant message pairs to keep per user in memory
+max_history_turns = 10
+
+[moderation]
+enabled = false
+log_channel_id = 0
+log_color = "#ED4245"
+ignored_channels = []
+ignored_users = []
+admin_roles = []
+admin_users = []
+
+[moderation.auto_delete]
+sexual = false
+hate = false
+violence = false
+self_harm = false
+
+[moderation.auto_punish]
+sexual = false
+hate = false
+violence = false
+self_harm = false
+
+# Valid values: "timeout", "kick", "ban"
+[moderation.auto_punish_type]
+sexual = "timeout"
+hate = "timeout"
+violence = "timeout"
+self_harm = "timeout"
+
+# Examples: "60s", "10m", "1h", "1d", "7d"
+[moderation.auto_punish_duration]
+sexual = "1d"
+hate = "1d"
+violence = "1d"
+self_harm = "1d"
