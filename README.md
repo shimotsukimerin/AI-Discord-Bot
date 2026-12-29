@@ -15,7 +15,7 @@ A Discord AI bot written in Rust powered by the Google Gemini API.
 
 1. Clone this repository and enter the folder:
    ```bash
-   git clone [<your-repo-url>](https://github.com/shimotsukimerin/AI-Discord-Bot)
+   git clone https://github.com/shimotsukimerin/AI-Discord-Bot
    cd AI-Discord-Bot
    ```
 2. Copy the example configuration file:
